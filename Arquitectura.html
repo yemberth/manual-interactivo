@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Técnico - Herramientas</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+    <link rel="icon" type="image/x-icon" href="../imagenes//foto del colegio.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="degra">
+    <header class="header shadow-sm">
+        <nav class="nav">
+            <div class="logo-left">
+                <img src="../imagenes/upta.png" alt="Logo UPTA" class="header-logo">
+            </div>
+            
+            <ul class="menu-nav">
+                <li><a style="text-decoration: none;" href="../index.html" class="link">Inicio</a></li>
+                <li><a style="text-decoration: none;" href="../src/introduccion.html" class="link">Introducción</a></li>
+                <li><a style="text-decoration: none;" href="../src/objetivos.html" class="link">Objetivos</a></li>
+                <li><a style="text-decoration: none;" href="../src/contenido.html" class="link">Contenido</a></li>
+                <li><a style="text-decoration: none;" href="../src/Arquitectura.html" class="link" id="link_activo">Herramientas</a></li>
+                <li><a style="text-decoration: none;" href="../src/glosario.html" class="link">Glosario</a></li>
+                <li><a style="text-decoration: none;" href="../src/recomendaciones.html" class="link">Recomendaciones</a></li>
+                <li><a style="text-decoration: none;" href="../src/Creditos.html" class="link">Creditos</a></li>
+            </ul>
+            <div class="logo-right">
+                <img src="../imagenes/foto del colegio.jpg" alt="Logo Escuela" class="header-logo">
+            </div>
+        </nav>
+    </header>
+
+    <main class="margin" style="margin-top: 100px; padding-bottom: 50px;">
+        <div class="container">
+            <!-- Encabezado -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold mb-3">Herramientas para Mantenimiento de Hardware</h1>
+                    <p class="lead text-muted">Conoce las herramientas esenciales y cómo utilizarlas correctamente</p>
+                    <div class="divider mx-auto mb-4" style="width: 100px; height: 4px; background: linear-gradient(90deg, #000, #333); border-radius: 2px;"></div>
+                </div>
+            </div>
+
+            <!-- Filtros por categoría -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <button class="btn btn-outline-dark category-btn active" data-category="all">Todas</button>
+                        <button class="btn btn-outline-dark category-btn" data-category="basicas">Básicas</button>
+                        <button class="btn btn-outline-dark category-btn" data-category="electricas">Eléctricas</button>
+                        <button class="btn btn-outline-dark category-btn" data-category="limpieza">Limpieza</button>
+                        <button class="btn btn-outline-dark category-btn" data-category="diagnostico">Diagnóstico</button>
+                        <button class="btn btn-outline-dark category-btn" data-category="seguridad">Seguridad</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de Herramientas -->
+            <div class="row g-4" id="tools-grid">
+                <!-- Destornilladores -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="basicas">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-screwdriver me-2"></i>Destornilladores</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/destornilladores.jpeg"
+                                     alt="Destornilladores" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué son?</h6>
+                            <p class="mb-3">Herramientas manuales utilizadas para apretar y aflojar tornillos de diferentes tipos y tamaños.</p>
+                            <h6 class="text-primary mb-3">Tipos principales:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Plano:</strong> Para tornillos de ranura recta</li>
+                                <li><strong>Phillips:</strong> Para tornillos de cruz</li>
+                                <li><strong>Punta de estrella:</strong> Para tornillos Torx</li>
+                                <li><strong>Hexagonal:</strong> Para tornillos Allen</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarlos:</h6>
+                            <ol>
+                                <li>Selecciona el tipo correcto según el tornillo</li>
+                                <li>Aplica presión firme mientras giras</li>
+                                <li>No fuerces si no encaja perfectamente</li>
+                                <li>Mantén el destornillador perpendicular a la superficie</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pinzas -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="basicas">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-toolbox me-2"></i>Pinzas</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/pinzas.jpg" 
+                                     alt="Pinzas" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué son?</h6>
+                            <p class="mb-3">Herramientas para sujetar, doblar o cortar componentes pequeños y cables.</p>
+                            <h6 class="text-primary mb-3">Tipos principales:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Pinzas de punta:</strong> Para manipulación precisa</li>
+                                <li><strong>Pinzas de corte:</strong> Para cortar cables</li>
+                                <li><strong>Pinzas de presión:</strong> Para sujetar firmemente</li>
+                                <li><strong>Pinzas antiestáticas:</strong> Para componentes electrónicos</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarlas:</h6>
+                            <ol>
+                                <li>Usa pinzas antiestáticas para componentes electrónicos</li>
+                                <li>Sujeta firmemente pero sin dañar los componentes</li>
+                                <li>Mantén las puntas limpias y afiladas</li>
+                                <li>Almacénalas con las puntas protegidas</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Multímetro -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="electricas diagnostico">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-bolt me-2"></i>Multímetro Digital</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/herramientas/multimetro.jpg" 
+                                     alt="Multímetro" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué es?</h6>
+                            <p class="mb-3">Instrumento de medición eléctrica que combina varias funciones en una sola unidad.</p>
+                            <h6 class="text-primary mb-3">Funciones principales:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Voltímetro:</strong> Mide voltaje (V)</li>
+                                <li><strong>Amperímetro:</strong> Mide corriente (A)</li>
+                                <li><strong>Ohmímetro:</strong> Mide resistencia (Ω)</li>
+                                <li><strong>Continuidad:</strong> Detecta circuitos cerrados</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarlo:</h6>
+                            <ol>
+                                <li>Selecciona la función adecuada en el dial</li>
+                                <li>Conecta las puntas en los bornes correctos</li>
+                                <li>Asegúrate de que el equipo esté apagado</li>
+                                <li>Comienza con el rango más alto de medición</li>
+                                <li>Lee los valores en la pantalla digital</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pulsera Antiestática -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="seguridad">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-user-shield me-2"></i>Pulsera Antiestática</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/Pulsera antiestática.jpg" 
+                                     alt="Pulsera Antiestática" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué es?</h6>
+                            <p class="mb-3">Dispositivo de seguridad que protege los componentes electrónicos de descargas electrostáticas (ESD).</p>
+                            <h6 class="text-primary mb-3">Componentes:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Correa ajustable:</strong> Se coloca en la muñeca</li>
+                                <li><strong>Cable de conexión:</strong> Con clip de cocodrilo</li>
+                                <li><strong>Resistencia:</strong> De 1 megaohmio para seguridad</li>
+                                <li><strong>Clip de conexión:</strong> Para conectar a tierra</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarla:</h6>
+                            <ol>
+                                <li>Coloca la pulsera en tu muñeca ajustándola bien</li>
+                                <li>Conecta el clip a una superficie metálica conectada a tierra</li>
+                                <li>Verifica que haga buen contacto con tu piel</li>
+                                <li>Usa siempre al manipular componentes sensibles</li>
+                                <li>No la uses si está dañada o el cable está roto</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kit de Limpieza -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="limpieza">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-spray-can me-2"></i>Kit de Limpieza</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/kit de limpieza.jpeg" 
+                                     alt="Kit de Limpieza" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué incluye?</h6>
+                            <p class="mb-3">Conjunto de productos y herramientas para limpiar equipos electrónicos sin dañarlos.</p>
+                            <h6 class="text-primary mb-3">Componentes esenciales:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Aire comprimido:</strong> Para eliminar polvo</li>
+                                <li><strong>Alcohol isopropílico:</strong> Para limpieza profunda</li>
+                                <li><strong>Brochas antiestáticas:</strong> Para polvo en zonas delicadas</li>
+                                <li><strong>Paños de microfibra:</strong> Sin pelusas</li>
+                                <li><strong>Limpiador de contactos:</strong> Para conectores</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarlo:</h6>
+                            <ol>
+                                <li>Apaga y desenchufa el equipo completamente</li>
+                                <li>Usa aire comprimido para polvo superficial</li>
+                                <li>Aplica alcohol isopropílico con paño de microfibra</li>
+                                <li>Limpia conectores con limpiador especializado</li>
+                                <li>Deja secar completamente antes de encender</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sopladora -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="limpieza">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-wind me-2"></i>Sopladora/Aspiradora</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/soplador.webp" 
+                                     alt="Sopladora" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué es?</h6>
+                            <p class="mb-3">Equipo para eliminar polvo y partículas de componentes electrónicos mediante aire a presión o succión.</p>
+                            <h6 class="text-primary mb-3">Tipos:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Sopladora eléctrica:</strong> Aire a presión</li>
+                                <li><strong>Aspiradora antiestática:</strong> Con filtro HEPA</li>
+                                <li><strong>Latas de aire comprimido:</strong> Para uso puntual</li>
+                                <li><strong>Sopladores manuales:</strong> Tipo fuelle</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarla:</h6>
+                            <ol>
+                                <li>Usa siempre en un área ventilada</li>
+                                <li>Mantén una distancia segura de los componentes</li>
+                                <li>No permitas que los ventiladores giren libremente</li>
+                                <li>Sopla en ángulo para no dañar componentes</li>
+                                <li>Usa boquillas adecuadas para cada área</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tester de Fuente -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="diagnostico electricas">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-power-off me-2"></i>Tester de Fuente</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/tester fuente.jpeg" 
+                                     alt="Tester de Fuente" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué es?</h6>
+                            <p class="mb-3">Herramienta especializada para probar fuentes de alimentación de computadoras sin necesidad de encender el equipo completo.</p>
+                            <h6 class="text-primary mb-3">Características:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Conectores ATX:</strong> Para fuentes estándar</li>
+                                <li><strong>LED indicadores:</strong> Muestran voltajes</li>
+                                <li><strong>Pinout de 24 pines:</strong> Conector principal</li>
+                                <li><strong>Conectores adicionales:</strong> Para PCIe, SATA, etc.</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarlo:</h6>
+                            <ol>
+                                <li>Desconecta la fuente de la motherboard</li>
+                                <li>Conecta el tester al conector principal de 24 pines</li>
+                                <li>Conecta otros cables si es necesario</li>
+                                <li>Enciende la fuente con el interruptor</li>
+                                <li>Verifica que todos los LED muestren valores correctos</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alicates de Crimpeo -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="basicas electricas">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-compress-alt me-2"></i>Alicates de Crimpeo</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/alicate de cripeo.webp" 
+                                     alt="Alicates de Crimpeo" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué son?</h6>
+                            <p class="mb-3">Herramientas especializadas para instalar conectores en cables, asegurando una conexión eléctrica firme y estable.</p>
+                            <h6 class="text-primary mb-3">Tipos:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Para RJ45:</strong> Para cables de red</li>
+                                <li><strong>Para RJ11:</strong> Para cables telefónicos</li>
+                                <li><strong>Para conectores molex:</strong> Para fuentes de poder</li>
+                                <li><strong>Alicates universales:</strong> Con boquillas intercambiables</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarlos:</h6>
+                            <ol>
+                                <li>Pela el cable con el pelador integrado</li>
+                                <li>Ordena los hilos según el estándar (T568A/B)</li>
+                                <li>Inserta los hilos en el conector hasta el fondo</li>
+                                <li>Coloca el conector en la ranura del alicate</li>
+                                <li>Aplica presión firme hasta escuchar un clic</li>
+                                <li>Verifica la conexión con un tester de cable</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lupa con Luz -->
+                <div class="col-lg-4 col-md-6 tool-card" data-category="diagnostico">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-header bg-dark text-white text-center py-3">
+                            <h5 class="mb-0"><i class="fas fa-search-plus me-2"></i>Lupa con Luz LED</h5>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="tool-image mb-3 text-center">
+                                <img src="../src/Herramientas/lupa.jpg" 
+                                     alt="Lupa con Luz" class="img-fluid rounded" style="height: 200px; object-fit: cover;">
+                            </div>
+                            <h6 class="text-primary mb-3">¿Qué es?</h6>
+                            <p class="mb-3">Herramienta de inspección que combina aumento óptico con iluminación LED para examinar componentes pequeños.</p>
+                            <h6 class="text-primary mb-3">Características:</h6>
+                            <ul class="mb-3">
+                                <li><strong>Aumento 2x-5x:</strong> Para detalles pequeños</li>
+                                <li><strong>LED blancos:</strong> Iluminación sin sombras</li>
+                                <li><strong>Brazos articulados:</strong> Posicionamiento flexible</li>
+                                <li><strong>Base pesada:</strong> Estabilidad durante el uso</li>
+                            </ul>
+                            <h6 class="text-primary mb-3">Cómo usarla:</h6>
+                            <ol>
+                                <li>Posiciona la lupa sobre el área a inspeccionar</li>
+                                <li>Ajusta la distancia para el enfoque correcto</li>
+                                <li>Enciende los LEDs para mejor visibilidad</li>
+                                <li>Examina soldaduras, circuitos y componentes</li>
+                                <li>Mantén las lentes limpias con paño de microfibra</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Consejos Generales -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="card border-warning shadow">
+                        <div class="card-header bg-warning text-dark">
+                            <h4 class="mb-0"><i class="fas fa-lightbulb me-2"></i>Consejos de Seguridad</h4>
+                        </div>
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h6 class="text-primary">Antes de comenzar:</h6>
+                                    <ul>
+                                        <li>Desconecta siempre el equipo de la corriente eléctrica</li>
+                                        <li>Usa pulsera antiestática conectada a tierra</li>
+                                        <li>Trabaja en un área limpia y bien iluminada</li>
+                                        <li>Organiza tus herramientas antes de empezar</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6 class="text-primary">Durante el mantenimiento:</h6>
+                                    <ul>
+                                        <li>Usa la herramienta adecuada para cada tarea</li>
+                                        <li>No fuerces componentes o conexiones</li>
+                                        <li>Mantén líquidos alejados de los equipos</li>
+                                        <li>Toma fotos antes de desarmar para referencia</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 Manual Técnico - Herramientas para Mantenimiento</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">E.T.I. "Mariano Fernández Fortique" - UPTA "Federico Brito Figueroa"</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Filtrado por categoría
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            const toolCards = document.querySelectorAll('.tool-card');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remover clase active de todos los botones
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    // Agregar clase active al botón clickeado
+                    this.classList.add('active');
+                    
+                    const category = this.getAttribute('data-category');
+                    
+                    // Mostrar/Ocultar herramientas según categoría
+                    toolCards.forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category').includes(category)) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
